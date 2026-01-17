@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do List App</title>
+
+  <!-- SweetAlert2 CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/sweetalert2@11/dist/sweetalert2.min.css">
+
+  <!-- CSS Lokal -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h2>To-Do List App</h2>
+
+    <input type="text" id="taskInput" placeholder="Masukkan nama tugas">
+    <button onclick="addTask()">Tambah</button>
+
+    <ul id="taskList"></ul>
+
+    <p>Total Tugas: <span id="totalTask">0</span></p>
+    <p>Tugas Selesai: <span id="doneTask">0</span></p>
+  </div>
+
+  <!-- SweetAlert2 JS -->
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+
+  <!-- JS Lokal -->
+  <script src="script.js"></script>
+</body>
+</html>

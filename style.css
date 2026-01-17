@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #d1839b;
+}
+
+.container {
+  width: 300px;
+  background: hsla(293, 32%, 79%, 0.945);
+  padding: 20px;
+  margin: 50px auto;
+  border-radius: 8px;
+}
+
+input {
+  width: 70%;
+  padding: 5px;
+}
+
+button {
+  padding: 6px 10px;
+}
+
+li {
+  list-style: none;
+  margin: 8px 0;
+}
+
+.done {
+  text-decoration: line-through;
+  color: gray;
+}
